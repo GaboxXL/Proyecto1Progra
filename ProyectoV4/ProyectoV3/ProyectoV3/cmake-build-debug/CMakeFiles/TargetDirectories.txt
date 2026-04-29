@@ -1,0 +1,3 @@
+C:/Users/mcmar/Desktop/wasa1/ProyectoV3 (2)/ProyectoV3/ProyectoV3/cmake-build-debug/CMakeFiles/SistemaMantenimiento.dir
+C:/Users/mcmar/Desktop/wasa1/ProyectoV3 (2)/ProyectoV3/ProyectoV3/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/mcmar/Desktop/wasa1/ProyectoV3 (2)/ProyectoV3/ProyectoV3/cmake-build-debug/CMakeFiles/rebuild_cache.dir
